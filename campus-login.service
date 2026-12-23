@@ -1,0 +1,17 @@
+[Unit]
+Description=校园网自动登录守护进程
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=your_username
+WorkingDirectory=/path/to/auto-login
+ExecStart=/usr/bin/python3 -u /path/to/auto-login/jxnu_wifi.py
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

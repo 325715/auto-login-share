@@ -1,0 +1,17 @@
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.idea/
+.vscode/
+*.log
+
+# PyInstaller builds and specs
+build/
+*.spec
+
+# Agent customizations
+.agents/
+
+# Reference repositories
+ref/
